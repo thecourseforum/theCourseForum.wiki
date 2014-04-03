@@ -21,6 +21,7 @@ Note: Macs should have this already
 `$ \curl -L https://get.rvm.io | bash -s stable`
 
 `$ source ~/.rvm/scripts/rvm`
+* Macs can skip this?
 
 ` $ rvm requirements`
 
@@ -47,6 +48,7 @@ Mac’s also need to install Homebrew and other dependencies
 `cd ~/`
 
 `nano .bashrc`
+* or use your favorite text editor
 
 Add this line to the file somewhere:
 * `[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"`
