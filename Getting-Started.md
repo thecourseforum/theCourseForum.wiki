@@ -44,7 +44,7 @@ Mac’s also need to install Homebrew and other dependencies
 
 ## Add to .bashrc (Ubuntu/Debian)
 
-`[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm“`
+`[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"`
 * Makes it so that you don’t need to run `source ~/.rvm/scripts/rvm` each time you start up a terminal
 
 >     parse_git_branch() {
