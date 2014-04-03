@@ -43,7 +43,7 @@ Mac’s also need to install Homebrew and other dependencies
 
 ` $ gem install rails -v 4.0.0`
 
-## Add to .bashrc (Ubuntu/Debian)
+## Edit ~/.bashrc (Ubuntu/Debian)
 
 `cd ~/`
 
