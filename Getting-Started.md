@@ -44,7 +44,12 @@ Mac’s also need to install Homebrew and other dependencies
 
 ## Add to .bashrc (Ubuntu/Debian)
 
-`[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"`
+`cd ~/`
+
+`nano .bashrc`
+
+Add this line to the file somewhere:
+* `[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"`
 * Makes it so that you don’t need to run `source ~/.rvm/scripts/rvm` each time you start up a terminal
 
 ## MySQL
