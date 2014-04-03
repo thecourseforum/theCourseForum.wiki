@@ -47,15 +47,6 @@ Mac’s also need to install Homebrew and other dependencies
 `[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"`
 * Makes it so that you don’t need to run `source ~/.rvm/scripts/rvm` each time you start up a terminal
 
->     parse_git_branch() {
->       git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/ (\1)/'
->     }
->     
->     export PS1="\[\033[1;32m\]\u@\h \[\033[1;34m\]\w\[\033[36m\]\$(parse_git_branch)\[\033[1;34m\] $ \[\033[0m\]"
-
-* Adds git branch name to terminal in git repos. 
-* Not necessary, but nice
-
 ## MySQL
 ### Mac OS X
 
