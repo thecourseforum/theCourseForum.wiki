@@ -1,22 +1,22 @@
-# Setting up theCourseForum
+## Setting up theCourseForum
 
-## Git
-### Mac
+### Git
+#### Mac
 
 [git-scm.com/download/mac](git-scm.com/download/mac)
 
-### Ubuntu/Debian
+#### Ubuntu/Debian
 
 `$ sudo apt-get install git`
 
-## Rails
-### Install curl 
+### Rails
+#### Install curl 
 
 Note: Macs should have this already
 
 `$ sudo apt-get install curl`
 
-### Install RVM (Ruby Version Manager)
+#### Install RVM (Ruby Version Manager)
 
 `$ \curl -L https://get.rvm.io | bash -s stable`
 
@@ -33,17 +33,17 @@ Mac’s also need to install Homebrew and other dependencies
 
 * `$ brew install libtool libxslt libksba penssl`
 
-### Install Ruby
+#### Install Ruby
 
 ` $ rvm install 2.0.0`
 
 `$ rvm use 2.0.0`
 
-### Install Rails
+#### Install Rails
 
 ` $ gem install rails -v 4.0.0`
 
-## Edit ~/.bashrc (Ubuntu/Debian)
+### Edit ~/.bashrc (Ubuntu/Debian)
 
 `cd ~/`
 
@@ -54,22 +54,22 @@ Add this line to the file somewhere:
 * `[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"`
 * Makes it so that you don’t need to run `source ~/.rvm/scripts/rvm` each time you start up a terminal
 
-## MySQL
-### Mac OS X
+### MySQL
+#### Mac OS X
 
 `$ brew install mysql`
 
 OR Install through the package?
 * [https://dev.mysql.com/doc/refman/5.0/en/macosx-installation.html](https://dev.mysql.com/doc/refman/5.0/en/macosx-installation.html)
 
-### Ubuntu/Debian
+#### Ubuntu/Debian
 
 `$ sudo apt-get install libmysqlclient-dev`
 
 `$ sudo apt-get install mysql-server`
 * Give it a password for the root user, will reference it as `$DB_PW`
 
-## Set up the Git Repository
+### Set up the Git Repository
 
 `$ git clone https://github.com/thecourseforum/theCourseForum`
 
@@ -79,7 +79,7 @@ OR Install through the package?
 
 * Switches to development branch
 
-## Set up the local instance
+### Set up the local instance
 
 `$ bundle install`
 
@@ -94,5 +94,5 @@ OR Install through the package?
 
 `$ rake db:setup`
 
-## Start the server!
+### Start the server!
 `$ rails s`
