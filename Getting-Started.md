@@ -74,6 +74,7 @@ OR Install through the package?
 #### Ubunutu/Debian
 
 `sudo apt-get install libqtwebkit-dev`
+*Needed for `capybara-webkit` gem for testing
 
 ### Set up the Git Repository
 
@@ -97,6 +98,9 @@ OR Install through the package?
 
 `$ touch config/initializers/secret_token.rb`
 * Add TheCourseForum::Application.config.secret_key_base = ‘othersecretkey1234’
+
+`cp config/application.yml.example config/application.yml`
+* Needed for global environment variables from `figaro` gem
 
 `$ rake db:setup`
 
