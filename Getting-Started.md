@@ -69,6 +69,12 @@ OR Install through the package?
 `$ sudo apt-get install mysql-server`
 * Give it a password for the root user, will reference it as `$DB_PW`
 
+### Other Dependencies
+
+#### Ubunutu/Debian
+
+`sudo apt-get install libqtwebkit-dev`
+
 ### Set up the Git Repository
 
 `$ git clone https://github.com/thecourseforum/theCourseForum`
