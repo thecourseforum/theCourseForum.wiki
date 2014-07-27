@@ -74,7 +74,7 @@ OR Install through the package?
 #### Ubunutu/Debian
 
 `$ sudo apt-get install libqtwebkit-dev`
-*Needed for `capybara-webkit` gem for testing
+* Needed for `capybara-webkit` gem for testing
 
 ### Set up the Git Repository
 
