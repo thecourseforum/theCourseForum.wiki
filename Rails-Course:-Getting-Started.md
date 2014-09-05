@@ -112,4 +112,10 @@ While in the `/vagrant` folder in the dev environment, or wherever on Mac OS X o
 
 The only reason I ask that you do it on your own is to save some time. This will install a bunch of stuff, and I don't want everyone using up HackCville's bandwidth. 
 
+### Step 5: Mentally Prepare! 
 
+You're all set up and ready to go! If any of the setup didn't make any sense, or you just have some general questions, feel free to [email me](mailto:tjd5at@virginia.edu), or ask during the course. I'm no Rails expert by any means, but I will try to answer any questions you may have.  
+
+Thanks for coming! 
+
+- Justin
