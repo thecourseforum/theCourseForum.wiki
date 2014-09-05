@@ -106,4 +106,10 @@ NOTE: I don't have a lot of experience with Mac OS. This is what I think will wo
    Add this line to the file somewhere: `[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"`
    * Makes it so that you don’t need to run source ~/.rvm/scripts/rvm each time you start up a terminal
 
+### Step 4: Create the initial Rails app. 
+
+While in the `/vagrant` folder in the dev environment, or wherever on Mac OS X or Ubuntu if you installed Rails natively, run `rails new ForumLight`. This will generate an base Rails application under the name "ForumLight", which is the name of the application we will be developing (a lighter version of theCourseForum). 
+
+The only reason I ask that you do it on your own is to save some time. This will install a bunch of stuff, and I don't want everyone using up HackCville's bandwidth. 
+
 
