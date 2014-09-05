@@ -6,6 +6,8 @@ This guide is for those attended the Intro to Rails course on September 10th, 20
 
 [http://git-scm.com/](http://git-scm.com/)
 
+* When you get to the screen with three options (something like Git Bash only, add to Windows terminal, and a third one with red text (don't do this one)), I usually do the second one. 
+
 #### Ubuntu
 
 `sudo apt-get install git`
