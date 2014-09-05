@@ -1,1 +1,1 @@
-[Rails Course](/Rails Course: Getting Started)
+[Rails Course](Rails Course: Getting Started)
