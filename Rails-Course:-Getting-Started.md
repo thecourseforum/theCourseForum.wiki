@@ -1,0 +1,48 @@
+This guide is for those attended the Intro to Rails course on September 10th, 2015. This will show you how to set up Ruby on Rails on three different operating systems. 
+
+### Step 1: Install git
+
+#### Windows & Mac OS X
+
+[http://git-scm.com/](http://git-scm.com/)
+
+#### Ubuntu
+
+`sudo apt-get install git`
+
+### Step 2: Install your favorite text editor. 
+
+You'll need some form of a text editor to develop anything. If you already have a favorite, great! If not, I recommend [Sublime Text](http://www.sublimetext.com/2). Version 2 or 3 is fine, I personally use the beta for ST3. Technially, ST is not free, but they have an unlimited trial period. I recommend purchasing it if you like it! 
+
+### Step 3: Set up Ruby and Rails.
+
+#### Windows (and either of the other OSs too if you don't want to do natively)
+
+Developing Ruby on Rails in Windows can be a pain. Many dependencies will have trouble installing, and many of Rails's modules (called gems) are not fully compatible with Windows. So this guide will run through how to set up an Ubuntu image through [rails-dev-box](https://github.com/rails/rails-dev-box) that you can develop using Windows. 
+
+1. [Download and install VirtualBox](https://www.virtualbox.org/wiki/Downloads). VirtualBox is a virtualization software package. It basically simulates other operating systems on your current OS.  
+
+2. [Download and install Vagrant](https://www.vagrantup.com/downloads.html). Vagrant is basically a wrapper for VirtualBox for creating and configuring virtual environments. 
+
+3. Clone the [rails-dev-box repository](https://github.com/rails/rails-dev-box). 
+
+   Start by opening a terminal or the Git Bash that installed with git. 
+
+   Run the command `git clone https://github.com/rails/rails-dev-box.git`
+
+4. Change directory into the folder: `cd rails-dev-box` 
+
+5. Set up the image using Vagrant. Run the command: `vagrant up`
+
+6. Once that is completed, you can connect to the image by running `vagrant ssh`
+
+7. Install rails: `gem install --no-rdoc --no-ri rails`. This will install rails without the documentation, because it take FOREVER to install, and you never really use it. If you really want it, you can run it without the `--no-rdoc --no-ri` flags. 
+
+You have successfully set up the development environment! Vagrant mirrors the `rails-dev-box` folder in Windows to the `/vagrant` folder in the development environment. So in the image you'll want to change directory into this folder: `cd /vagrant`
+
+To shutdown this image, just press CTRL+D to logout, then once you're back in the Windows side, run `vagrant halt` to turn it off. To restart, just run `vagrant up` again. 
+
+#### Mac OS X
+
+#### Ubuntu
+
