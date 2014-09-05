@@ -1,6 +1,6 @@
 This guide is for those attended the Intro to Rails course on September 10th, 2015. This will show you how to set up Ruby on Rails on three different operating systems. Please do these steps before arriving! This will require an internet connection. 
 
-### Step 1: Install git
+### Step 1: Download and install git
 
 #### Windows & Mac OS X
 
