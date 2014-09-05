@@ -58,7 +58,7 @@ NOTE: I don't have a lot of experience with Mac OS. This is what I think will wo
 
    `rvm requirements`   
 
-3. Install/Update to Ruby 2.1.1
+3. Install Ruby 2.1.1
 
    `rvm install 2.1.1`
 
@@ -71,4 +71,39 @@ NOTE: I don't have a lot of experience with Mac OS. This is what I think will wo
    If you really want the documentation that takes forever to install, you can run it without the `--no-rdoc --no-ri` flags.
  
 #### Ubuntu
+
+1. Install curl (if you don't already have it)
+
+   `sudo apt-get install curl`
+
+2. Install Ruby Version Manager (RVM)
+
+   `\curl -L https://get.rvm.io | bash -s stable`
+
+   `source ~/.rvm/scripts/rvm`
+
+   `rvm requirements`
+
+3. Install Ruby 2.1.1
+
+   `rvm install 2.1.1`
+
+   `rvm use 2.1.1`
+
+4. Install Rails
+
+   `gem install --no-rdoc --no-ri rails`
+
+   If you really want the documentation that takes forever to install, you can run it without the `--no-rdoc --no-ri` flags.
+
+5. Edit ~/.bashrc (Ubuntu/Debian)
+
+   `cd ~/`
+
+   `nano .bashrc`
+   * or use your favorite text editor
+
+   Add this line to the file somewhere: `[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"`
+   * Makes it so that you don’t need to run source ~/.rvm/scripts/rvm each time you start up a terminal
+
 
