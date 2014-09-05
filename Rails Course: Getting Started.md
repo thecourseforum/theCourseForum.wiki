@@ -116,7 +116,11 @@ The only reason I ask that you do it on your own is to save some time. This will
 
 ### Step 5: Mentally Prepare! 
 
-You're all set up and ready to go! If any of the setup didn't make any sense, or you just have some general questions, feel free to [email me](mailto:tjd5at@virginia.edu), or ask during the course. I'm no Rails expert by any means, but I will try to answer any questions you may have.  
+You're all set up and ready to go! 
+
+I will be assuming you have a basic understanding of HTML. If you want some practice, [Codecademy](http://www.codecademy.com/tracks/web) is a great place to start!
+
+If any of the setup didn't make any sense, or you just have some general questions, feel free to [email me](mailto:tjd5at@virginia.edu), or ask during the course. I'm no Rails expert by any means, but I will try to answer any questions you may have.  
 
 Thanks for coming! 
 
