@@ -98,7 +98,7 @@ NOTE: I don't have a lot of experience with Mac OS. This is what I think will wo
 
    If you really want the documentation that takes forever to install, you can run it without the `--no-rdoc --no-ri` flags.
 
-5. Edit ~/.bashrc (Ubuntu/Debian)
+5. Edit ~/.bashrc
 
    `cd ~/`
 
