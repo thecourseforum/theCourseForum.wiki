@@ -6,6 +6,10 @@ This guide is for those attended the Intro to Rails course on September 10th, 20
 
 The only issue with this is that it relies on an internet connection, and it should be fine with HackCville's internet, but if you want something more stable, try Option #2. 
 
+Once you've opened the IDE, run `rails new ForumLight`. This will generate an base Rails application under the name "ForumLight", which is the name of the application we will be developing (a lighter version of theCourseForum). 
+
+The only reason I ask that you do it on your own is to save some time. This will install a bunch of stuff, and I don't want everyone using up HackCville's bandwidth. 
+
 ## Option 2: Rails-Dev-Box
 
 ### Step 1: Download and install git
@@ -122,7 +126,9 @@ While in the `/vagrant` folder in the dev environment, or wherever on Mac OS X o
 
 The only reason I ask that you do it on your own is to save some time. This will install a bunch of stuff, and I don't want everyone using up HackCville's bandwidth. 
 
-### Step 5: Mentally Prepare! 
+## For Everyone
+
+### Mentally Prepare! 
 
 You're all set up and ready to go! 
 
