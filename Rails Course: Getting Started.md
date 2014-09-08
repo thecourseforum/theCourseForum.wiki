@@ -1,4 +1,12 @@
-This guide is for those attended the Intro to Rails course on September 10th, 2015. This will show you how to set up Ruby on Rails on three different operating systems. Please do these steps before arriving! This will require an internet connection. 
+This guide is for those attended the Intro to Rails course on September 10th, 2015. This will show you how to set up Ruby on Rails on three different operating systems. Please do these steps before arriving! This will require an internet connection to set up. 
+
+## Option 1: Nitrous.IO
+
+[Nitrious.IO](https://www.nitrous.io/) is a quick way to set up a Rails Environment through an online virtual machine. Just sign up for an account, select Ruby on Rails, and your environment is all set up! 
+
+The only issue with this is that it relies on an internet connection, and it should be fine with HackCville's internet, but if you want something more stable, try Option #2. 
+
+## Option 2: Rails-Dev-Box
 
 ### Step 1: Download and install git
 
