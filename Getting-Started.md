@@ -80,7 +80,7 @@ OR Install through the package?
 
 `$ git clone https://github.com/thecourseforum/theCourseForum`
 
-`$ cd theCourseforum`
+`$ cd theCourseForum`
 
 `$ git checkout development`
 
