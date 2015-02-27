@@ -12,7 +12,7 @@ When providing a file or directory name, tab will attempt to auto-complete the n
 
 All terminal commands accept option flags, denoted either by a single hyphen or double hyphens. Flags can be combined, i.e. `ls -a -l` is equivalent to `ls -al` Double hyphenated flags are simply more verbose versions of their single hyphen version, `ls -a` is equivalent to `ls --all`
 
-Command line tool outputs can be piped in or outputted to other commands or files, known as I/O redirection. This is denoted by `<` or `>` for pipe in and pipe out respectively. For example, a `ls` command's output can be saved into `file.txt` through `ls > file.txt'
+Command line tool outputs can be piped in or outputted to other commands or files, known as I/O redirection. This is denoted by `<` or `>` for pipe in and pipe out respectively. For example, a `ls` command's output can be saved into `file.txt` through `ls > file.txt`
 
 Commands can be chained with a semicolon, e.g. `ls;ls` will output the directory listing twice. Bash scripting, or chaining many multiple commands using flow structures (if-else) is beyond the scope of this article, but those scripts are usually saved as `any_name.sh`
 
