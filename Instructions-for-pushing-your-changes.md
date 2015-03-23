@@ -1,6 +1,6 @@
 So you've made some changes to your local repository, and now you want to push them up. How do you do this?
 
-###### NOTE: You close an issue with a commit by adding `closes #1` or `fixes #3` to your commit message where the # represent the issue number. 
+###### NOTE: You close an issue with a commit by adding `closes #N` or `fixes #N` to your commit message where the N represents the issue number. 
 
 ### I am on the same branch (usually master)
 
