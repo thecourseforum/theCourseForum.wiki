@@ -17,6 +17,7 @@ We recognize the need for exercises to introduce the power of front-end developm
 4. Make the list of professors when viewing a course collapsible when the Enter key is pressed.
 5. Now make that list collapsible by clicking on the dividing line.
 6. Populate the Recommendations tab with Most Popular Courses in your Major(s) (may require ORM familiarity).
+7. Populate the Recommendations tab with the Most Expensive Courses in your Major(s) (may require ORM familiarity).
 
 ## Advanced
 
