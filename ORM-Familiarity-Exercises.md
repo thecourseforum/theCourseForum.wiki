@@ -4,19 +4,19 @@ We recognize the need for exercises to introduce how ORMs work and how flexible 
 
 ## Introductory Exercises (exploratory)
 
-1. Return how many Subdepartments there are.
-2. Return the number of courses in a given Subdepartment - say the CS department.
-3. Return an array of professors that correspond to a given course - say ECON 2010.
-4. Return an array of days i.e. [Mo,We], that a course has been offered, ever - say ECON 2010.
-5. Return an array of Subdepartment mnemonics that a Professor teaches in - say Roquinaldo Ferreira.
-6. Find the Subdepartment with the most courses.
-7. (advanced) now turn each of the above into one line.
+1. Return how many Subdepartments there are. &#10003;
+2. Return the number of courses in a given Subdepartment - say the CS department. &#10003;
+3. Return an array of professors that correspond to a given course - say ECON 2010. &#10003;
+4. Return an array of days i.e. [Mo,We], that a course has been offered, ever - say ECON 2010. &#10003;
+5. Return an array of Subdepartment mnemonics that a Professor teaches in - say Roquinaldo Ferreira. &#10003;
+6. Find the Subdepartment with the most courses. &#10003;
+7. (advanced) now turn each of the above into one line. &#10003;
 
 ## Intermediate Exercises
 
-1. Compute the average rating for all courses in the COMM subdepartment.
-2. Find the subdepartment with the largest amount of reviews.
-3. Find how many courses that have sections only before 3PM.
+1. Compute the average rating for all courses in the COMM subdepartment. &#10003;
+2. Find the subdepartment with the largest amount of reviews. &#10003;
+3. Find how many courses that have sections only before 3PM. 
 4. Find the Subdepartment with the most total capacity.
 5. Find the average units per course in the CS department.
 5. Return a course matching by title, i.e. "Program and Data" - notice no "Representation"!
