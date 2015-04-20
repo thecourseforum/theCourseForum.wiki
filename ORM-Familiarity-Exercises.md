@@ -16,7 +16,7 @@ We recognize the need for exercises to introduce how ORMs work and how flexible 
 
 1. Compute the average rating for all courses in the COMM subdepartment. &#10003;
 2. Find the subdepartment with the largest amount of reviews. &#10003;
-3. Find how many courses that have sections only before 3PM. 
+3. Find how many courses that have sections only before 3PM. &#10003;
 4. Find the Subdepartment with the most total capacity.
 5. Find the average units per course in the CS department.
 5. Return a course matching by title, i.e. "Program and Data" - notice no "Representation"!
