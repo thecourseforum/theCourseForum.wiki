@@ -4,12 +4,13 @@ We recognize the need for exercises to introduce the power of front-end developm
 
 ## Introductory
 
-1. Put a hover tooltip in the scheduler over a section that shows additional information, i.e. SIS Class Number. ✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓
-2. In Course Listings, bold the courses that are taught in the upcoming semester (Fall 2015).✓
-(section information has not been uploaded on my local database)
-3. Manually code in an easter egg that detects the Konami code - alerts "Easter Egg!"✓
-(Super secret code is: up up down down left right left right)
-4. Make the Save Course button actually work.✓
+✓ 1. Put a hover tooltip in the scheduler over a section that shows additional information, i.e. SIS
+     Class Number
+✓ 2. In Course Listings, bold the courses that are taught in the upcoming semester (Fall 2015).
+     (section information has not been uploaded on my local database)
+✓ 3. Manually code in an easter egg that detects the Konami code - alerts "Easter Egg!"
+     (Super secret code is: up up down down left right left right)
+✓ 4. Make the Save Course button actually work.
 
 ## Intermediate
 
