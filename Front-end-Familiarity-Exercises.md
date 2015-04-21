@@ -9,7 +9,7 @@ We recognize the need for exercises to introduce the power of front-end developm
 (section information has not been uploaded on my local database)
 3. Manually code in an easter egg that detects the Konami code - alerts "Easter Egg!"✓
 (Super secret code is: up up down down left right left right)
-4. Make the Save Course button actually work.
+4. Make the Save Course button actually work.✓
 
 ## Intermediate
 
