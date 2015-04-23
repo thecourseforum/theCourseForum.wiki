@@ -20,8 +20,8 @@ We recognize the need for exercises to introduce the power of front-end developm
 1. Put a hover tip over each Grade Wheel section that shows the percentage.
 2. Hide the sidebar if the screen resolution is less than 960px (can use Javascript!).
 3. Now do the prior exercise with CSS only.
-4. Make the list of professors when viewing a course collapsible when the Enter key is pressed.
-5. Now make that list collapsible by clicking on the dividing line.
+✓4. Make the list of professors when viewing a course collapsible when the Enter key is pressed.
+✓5. Now make that list collapsible by clicking on the dividing line. (The list collapses when it either the professor list side is clicked, or the right side of the course page with professor ratings/grade distributions/reviews [which includes the dividing line])
 6. Populate the Recommendations tab with Most Popular Courses in your Major(s) (may require ORM familiarity).
 7. Populate the Recommendations tab with the Most Expensive Courses in your Major(s) (may require ORM familiarity).
 
