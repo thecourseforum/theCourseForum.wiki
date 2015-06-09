@@ -46,7 +46,7 @@ Mac’s also need to install Homebrew and other dependencies
 
 * `$ ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
 
-* `$ brew install libtool libxslt libksba penssl`
+* `$ brew install libtool libxslt libksba openssl`
 
 #### Install Ruby
 
