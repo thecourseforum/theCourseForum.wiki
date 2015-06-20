@@ -60,4 +60,5 @@ The following list will cover basic terminal proficiency, providing commonly use
 These tools will often be installed as packages, and most will merit their own wiki page for specifics.
 
 * `apt-get` (or `yum`) - installs packages using [packaging manager systems.](https://github.com/thecourseforum/theCourseForum/wiki/Packaging-Managers)
-* `vim` - terminal text editor for files - see 
+* `vim` - terminal text editor for files
+* `subl` - See [here](http://askubuntu.com/questions/396938/how-do-i-make-sublime-text-3-the-default-text-editor) for directions on how to make this shortcut to use Sublime as your default text editor
