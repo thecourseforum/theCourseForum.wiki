@@ -52,6 +52,8 @@ The following list will cover basic terminal proficiency, providing commonly use
 * `man` - gives the manual or help documentation for any command, e.g. `man ls` Helpful for describing any flags that you are unsure of.
 * `cat` - reads a filename and directly outputs (pipes) to terminal, e.g. `cat foo.bar` Can also concatenate files together when using I/O redirection, e.g. `cat file1 file2 > new_file` will combine `file1` and `file2` contents into `new_file`. To append a file to another, `cat file1 >> file2` will add `file1` contents to the end of `file2`.
 * `tail` - outputs the last lines of a file to the terminal. Used with the `-f` or `--follow` flag to continuously monitor a file's output, usually when accessing log files, e.g. `tail -f log.txt`
+* `ls -ltra` - lists all files in a directory as well as their permissions, ownership, last modified date, and in reverse alphabetical order
+* `chown <user>:<group> <file>` - files are owned by users and also by groups. Sometimes you won't be able to run a program or open a file because you don't have permission to do so. The `chown` command can be run as root and modify who has permission to use the file or program
 * `clear` - clears the current output buffer, so the terminal screen is clean.
 * `exit` - closes the current terminal window.
 
