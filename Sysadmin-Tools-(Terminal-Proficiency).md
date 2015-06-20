@@ -4,7 +4,29 @@ The majority of tools used by developers have command-line options, which provid
 
 ## Structure of Unix
 
-Unix distros will nest all folders inside a root directory, simply named `/` - or the Windows equivalent of `C:\`. Base commands, such as `ls` or `cat` (to be explained later) will be in `/bin` - akin to Windows' `C:\Program Files`. The home folder, or `C:\Users\Joe` is located (at least in Ubuntu) in `/home/joe`. Single periods, `.` will denote the current directory or file, while double periods, `..` will denote the parent directory.
+Unix distros (short for distributions) nest all folders inside a root directory, simply named `/` - or the Windows equivalent of `C:\`. The home folder, denoted as `C:\Users\Joe` in Windows is located in `/home/joe` on linux boxes. Single periods, `.` denote the current directory or file, while double periods, `..` will denote the parent directory (more on this later).
+
+* `/` - The root directory. The Windows equivalent is `C:\`
+* `/bin` - (short for binaries). Base commands necessary for file navigation like `ls`, `cp`, or `cat` reside here
+* `/boot` - Contains essential startup information
+* `/cdrom` - Cd's can be "mounted" in this directory. Mounting a device means making it visible to your computer. However, you should typically mount all of your devices to `/media`
+* `/dev` - Contains system drivers and important system files
+* `/etc` - Pronounced "ET - see". Contains essential system and network configuration files. Do NOT mess with this directory
+* `/home` - This is where all users are stored with the exception of root. Windows equivalent of "My Documents and Settings." Holds personal files and settings
+* `/lib` - Contains the library files for all the binaries in `/bin` and `/sbin`
+* `/lost+found` - Recovered files are placed here if your system crashes
+* `/media` - All mounted devices go here: usb's, cd's, dvd's, and all other flash drives
+* `/mnt` - Mount point for temporary file settings. You should be using `/media`
+* `/opt` - If you are using the Solaris distro then you are the only one who uses this
+* `/proc` - Not important
+* `/root` - Very important. This is the directory for the root/super user. `/root` ~ `/home/daniel`
+* `/run` - Not important
+* `/sbin` - Binaries reserved for root/super users are stored here
+* `/srv` - Short for "serve". Not important
+* `/sys` - Contains kernel and system settings
+* `/tmp` - Holds temporary files. This directory is cleaned on every reboot. It is not good practice to manually delete things from here
+* `/usr` - Contains binaries and libraries for user applications. `/usr/bin` and `/usr/sbin` contain non-essential system commands
+`/var` - Short for "variable." Contains files that vary as the system runs, like log files and caches.
 
 ### General Terminal Terminology
 
