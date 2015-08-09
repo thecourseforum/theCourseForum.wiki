@@ -10,7 +10,8 @@
 
 #### Mac
 1. Go to [installrails.com](http://installrails.com/steps/choose_os_version) and follow the tutorial
-2. Install **mysql** by following [this](http://stackoverflow.com/questions/4359131/brew-install-mysql-on-mac-os/6378429#6378429) stackoverflow answer <br>
+2. Install **mysql** by following [this](http://stackoverflow.com/questions/4359131/brew-install-mysql-on-mac-os/6378429#6378429) stackoverflow answer
+<br>
 _Troubleshooting_
 * The infamous MySQL socket error. See [here](http://coolestguidesontheplanet.com/get-apache-mysql-php-phpmyadmin-working-osx-10-10-yosemite/) 
 
