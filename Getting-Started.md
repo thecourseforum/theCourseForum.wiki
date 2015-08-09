@@ -1,4 +1,4 @@
-## Setting Up Your Environment - Newer
+## Setting up theCourseForum - Newer
 * Git
 * Sublime
 * RVM
