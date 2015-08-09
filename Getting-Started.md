@@ -1,4 +1,4 @@
-# Setting Up Your Environment - Newer
+## Setting Up Your Environment - Newer
 * Git
 * Sublime
 * RVM
@@ -8,26 +8,24 @@
 * Xcode (Mac only)
 * Homebrew (Mac only)
 
-## Mac
+#### Mac
 1. Go to [installrails.com](http://installrails.com/steps/choose_os_version) and follow the tutorial
 2. Install **mysql** by following [this](http://stackoverflow.com/questions/4359131/brew-install-mysql-on-mac-os/6378429#6378429) stackoverflow answer
 
-## Linux (Ubuntu/Debian)
+#### Linux (Ubuntu/Debian)
 1. Install sublime 
 2. Go to http://railsapps.github.io/installrubyonrails-ubuntu.html and follow the tutorial. When you get to 'Databases for Rails', install **mysql** database
 `$ sudo apt-get install libmysqlclient-dev`
 `$ sudo apt-get install mysql-server`
 * Give it a password for the root user, will reference it as `$DB_PW`
 
-## Windows
+#### Windows
 Use Cloud9. https://c9.io/
 
-
-
-
-
-
-
+<br>
+<br>
+<br>
+<br>
 
 ## Setting up theCourseForum - Older
 
