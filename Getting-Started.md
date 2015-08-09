@@ -14,7 +14,7 @@
 
 #### Linux (Ubuntu/Debian)
 1. Install sublime 
-2. Go to http://railsapps.github.io/installrubyonrails-ubuntu.html and follow the tutorial. When you get to 'Databases for Rails', install **mysql** database <br>
+2. Go to http://railsapps.github.io/installrubyonrails-ubuntu.html and follow the tutorial. When you get to 'Databases for Rails', install the **mysql** database <br>
 `$ sudo apt-get install libmysqlclient-dev` <br>
 `$ sudo apt-get install mysql-server` <br>
 * Give it a password for the root user, will reference it as `$DB_PW`
