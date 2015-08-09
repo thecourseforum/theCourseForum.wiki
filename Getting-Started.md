@@ -13,7 +13,7 @@
 2. Install **mysql** by following [this](http://stackoverflow.com/questions/4359131/brew-install-mysql-on-mac-os/6378429#6378429) stackoverflow answer
 
 #### Linux (Ubuntu/Debian)
-1. Install sublime 
+1. Install [sublime](http://askubuntu.com/questions/172698/how-do-i-install-sublime-text-2-3) 
 2. Go to http://railsapps.github.io/installrubyonrails-ubuntu.html and follow the tutorial. When you get to 'Databases for Rails', install the **mysql** database <br>
 `$ sudo apt-get install libmysqlclient-dev` <br>
 `$ sudo apt-get install mysql-server` <br>
