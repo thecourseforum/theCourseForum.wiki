@@ -25,6 +25,62 @@ _TroubleShooting_
 #### Windows
 Use Cloud9. https://c9.io/
 
+
+#### Setting up the local instance
+`$ cd theCourseForum/` <br>
+`$ bundle install` <br>
+
+`$ cp config/database.yml.skel config/database.yml`
+* Add `$DB_PW` to password fields in database.yml
+* Verify that the socket field has a correct path!!!
+
+`$ cp config/initializers/devise.rb.example config/initializers/devise.rb`
+* Add `config.secret_key = "mysecretkey1234"` to devise.rb  (this is already in the example)
+
+`$ touch config/initializers/secret_token.rb`
+* Add `TheCourseForum::Application.config.secret_key_base = "othersecretkey1234"`
+
+`$ cp config/application.yml.example config/application.yml`
+* Needed for global environment variables from `figaro` gem
+
+
+#### Set up Your Database
+- Log onto phpmyadmin -> http://phpmyadmin.thecourseforum.com/
+- Expand _thecourse_ tab on the left
+- Expand _beta_ and click the **thecourse_beta** database
+- Click Export and to download **thecourse_beta.sql**
+- Repeat these steps for the **thecourse_production** database
+- You should now have **thecourse_beta.sql** and **thecourse_production.sql** in your `~/Downloads/` directory
+
+Verify that mysql is installed
+`$ mysql --version` <br>
+`mysql  Ver 14.14 Distrib 5.6.26, for osx10.8 (x86_64) using  EditLine wrapper` <br>
+
+Log in to mysql and set up the databases
+`$ cd ~/Downloads/` <br>
+`$ mysql -u root -p` <br>
+`[Enter your password]` <br>
+`$ show databases;` <br>
+If you already have thecourseforum_development and/or thecourseforum_production databases, drop them <br>
+Else, skip these next two commands <br>
+`$ drop database thecourseforum_development;` <br>
+`$ drop database thecourseforum_production;` <br>
+
+`$ create database thecourseforum_development;` <br>
+`$ create database thecourseforum_production;` <br>
+
+`$ use thecourseforum_production;` <br>
+`$ source thecourse_production.sql` <br>
+
+`$ use thecourseforum_development;` <br>
+`$ source thecourse_beta.sql` <br>
+
+Exit mysql
+`ctrl-D`
+
+### Start the server!
+`$ rails s`
+
 <br>
 <br>
 <br>
