@@ -70,10 +70,10 @@ Else, skip these next two commands <br>
 `$ create database thecourseforum_production;` <br>
 
 `$ use thecourseforum_production;` <br>
-`$ source thecourse_production.sql` <br>
+`$ source thecourseforum_production.sql` <br>
 
 `$ use thecourseforum_development;` <br>
-`$ source thecourse_beta.sql` <br>
+`$ source thecourseforum_beta.sql` <br>
 
 Exit mysql
 `ctrl-D`
