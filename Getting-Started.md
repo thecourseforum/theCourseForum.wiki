@@ -23,7 +23,7 @@ _TroubleShooting_
 * Give it a password for the root user, will reference it as `$DB_PW`
 
 #### Windows
-Use Cloud9. https://c9.io/
+Use Cloud9. https://c9.io/  <br>
 Dual boot guide for [Windows 10](http://linux.about.com/od/howtos/tp/How-To-Install-Ubuntu-Linux-On-Windows-10-In-24-Steps.htm)
 
 
