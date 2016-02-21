@@ -24,6 +24,8 @@ _TroubleShooting_
 
 #### Windows
 Use Cloud9. https://c9.io/
+Dual boot guide for [Windows 10](http://linux.about.com/od/howtos/tp/How-To-Install-Ubuntu-Linux-On-Windows-10-In-24-Steps.htm)
+
 
 
 #### Setting up the local instance
