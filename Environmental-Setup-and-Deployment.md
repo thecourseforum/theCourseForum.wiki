@@ -106,6 +106,7 @@ OR Install through the package?
 `$ bundle install`
 
 You may have to install libgmp3-dev for the json gem to install properly
+
 `sudo apt-get install libgmp3-dev`
 
 `$ cp config/database.yml.skel config/database.yml`
