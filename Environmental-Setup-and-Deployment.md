@@ -97,13 +97,16 @@ OR Install through the package?
 
 `$ cd theCourseForum`
 
-`$ git checkout development`
+`$ git checkout master`
 
-* Switches to development branch
+* Switches to master branch
 
 ### Set up the local instance
 
 `$ bundle install`
+
+You may have to install libgmp3-dev for the json gem to install properly
+`sudo apt-get install libgmp3-dev`
 
 `$ cp config/database.yml.skel config/database.yml`
 * Add `$DB_PW` to password fields in database.yml 
