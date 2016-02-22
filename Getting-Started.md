@@ -40,7 +40,7 @@ Ensure you are downloading from the correct repository with:
 * `\curl -sSL https://get.rvm.io | bash` To download the RVM install script
 * You may have to reload your terminal window (close terminal and restart it) or with `/bin/bash --login`
 * `rvm install 2.2.3` to install Ruby 2.2.3
-* We use Bundler to manage our gems (Ruby libraries), so make sure 'gem install bundler' is run as well.
+* We use Bundler to manage our gems (Ruby libraries), so make sure `gem install bundler` is run as well.
 
 ## MySQL Server
 
