@@ -56,7 +56,7 @@ MySQL is our choice of database for theCourseForum. Proficiency with the MySQL c
 
 Alternatively, you can `cd` into the project directory, and run `rake db:create` to create your databases. Either is sufficient.
 
-To actually load the database with data, see one of the senior team members for access to the database, found [here] (phpmyadmin.thecourseforum.com).
+To actually load the database with data, see one of the senior team members for access to the database, found [here] (http://phpmyadmin.thecourseforum.com).
 
 ## Installing gems
 
