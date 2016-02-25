@@ -70,7 +70,7 @@ You may need `sudo apt-get install libmysqlclient-dev` to install this gem.
 
 ### json
 
-You may need `sudo apt-get install libgmpg` for this one.
+You may need `sudo apt-get install libgmp3-dev` for this one.
 
 ### Others
 
